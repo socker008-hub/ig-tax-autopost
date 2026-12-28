@@ -1,0 +1,16 @@
+# 실제 회계 데이터·파생 데이터는 절대 커밋하지 않는다
+data/
+work/
+*.DBS
+*.DBS-wal
+*.DBS-shm
+*.dbs
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.xlsx
+*.csv
+.env
+logs/
+phase1_out/
